@@ -22,6 +22,7 @@ markers:
   - {type: line-break, offset: 10, content: '', id: KR2f0015_WYG_002-1a03}
   - {type: indent, offset: 10, content: 　　, id: KR2f0015_krp_002-bkkind5}
   - {type: punctuation, offset: 19, content: (, id: KR2f0015_krp_002-bkkpn1}
+  - {type: voice, offset: 19, length: 35, name: note, id: n1}
   - {type: punctuation, offset: 29, content: /, id: KR2f0015_krp_002-bkkpn2}
   - {type: substitution, offset: 29, original: 徳, replacement: 德, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20773}}
   - {type: punctuation, offset: 39, content: ), id: KR2f0015_krp_002-bkkpn3}
@@ -84,6 +85,7 @@ markers:
   - {type: line-break, offset: 207, content: '', id: KR2f0015_WYG_002-1b05}
   - {type: indent, offset: 207, content: 　　, id: KR2f0015_krp_002-bkkind7}
   - {type: punctuation, offset: 216, content: (, id: KR2f0015_krp_002-bkkpn7}
+  - {type: voice, offset: 216, length: 31, name: note, id: n2}
   - {type: punctuation, offset: 226, content: /, id: KR2f0015_krp_002-bkkpn8}
   - {type: substitution, offset: 230, original: 攷, replacement: 考, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16303}}
   - {type: punctuation, offset: 236, content: ), id: KR2f0015_krp_002-bkkpn9}
@@ -350,6 +352,7 @@ markers:
   - {type: line-break, offset: 1179, content: '', id: KR2f0015_WYG_002-4b08}
   - {type: indent, offset: 1179, content: 　　, id: KR2f0015_krp_002-bkkind12}
   - {type: punctuation, offset: 1187, content: (, id: KR2f0015_krp_002-bkkpn13}
+  - {type: voice, offset: 1187, length: 25, name: note, id: n3}
   - {type: punctuation, offset: 1198, content: /, id: KR2f0015_krp_002-bkkpn14}
   - {type: punctuation, offset: 1209, content: ), id: KR2f0015_krp_002-bkkpn15}
   - {type: 'kr:newline', offset: 1209, content: '
@@ -554,6 +557,7 @@ markers:
   - {type: line-break, offset: 1921, content: '', id: KR2f0015_WYG_002-7a06}
   - {type: indent, offset: 1921, content: 　　, id: KR2f0015_krp_002-bkkind16}
   - {type: punctuation, offset: 1929, content: (, id: KR2f0015_krp_002-bkkpn19}
+  - {type: voice, offset: 1929, length: 25, name: note, id: n4}
   - {type: punctuation, offset: 1940, content: /, id: KR2f0015_krp_002-bkkpn20}
   - {type: punctuation, offset: 1951, content: ), id: KR2f0015_krp_002-bkkpn21}
   - {type: 'kr:newline', offset: 1951, content: '
@@ -1077,6 +1081,7 @@ markers:
   - {type: line-break, offset: 3949, content: '', id: KR2f0015_WYG_002-13b04}
   - {type: indent, offset: 3949, content: 　　　, id: KR2f0015_krp_002-bkkind21}
   - {type: punctuation, offset: 3951, content: (, id: KR2f0015_krp_002-bkkpn25}
+  - {type: voice, offset: 3951, length: 21, name: note, id: n5}
   - {type: punctuation, offset: 3962, content: /, id: KR2f0015_krp_002-bkkpn26}
   - {type: substitution, offset: 3970, original: 増, replacement: 增, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20766}}
   - {type: punctuation, offset: 3972, content: ), id: KR2f0015_krp_002-bkkpn27}
@@ -1476,6 +1481,7 @@ markers:
   - {type: line-break, offset: 5541, content: '', id: KR2f0015_WYG_002-18b03}
   - {type: indent, offset: 5541, content: 　　, id: KR2f0015_krp_002-bkkind24}
   - {type: punctuation, offset: 5550, content: (, id: KR2f0015_krp_002-bkkpn28}
+  - {type: voice, offset: 5550, length: 22, name: note, id: n6}
   - {type: punctuation, offset: 5560, content: /, id: KR2f0015_krp_002-bkkpn29}
   - {type: punctuation, offset: 5570, content: ), id: KR2f0015_krp_002-bkkpn30}
   - {type: 'kr:newline', offset: 5570, content: '
@@ -2002,4 +2008,4 @@ markers:
 
       ', id: KR2f0015_krp_002-bkkkrnewl431}
   back: []
-hash: sha256:8471134d88e13e8f52b40e08fc2f72234b6739b264090a06b9373538c91d7aa3
+hash: sha256:a71ad74281089bfc9c35467e6dcaaf18eb99e71f9d68a5da45a6b2a26cfb64c3
